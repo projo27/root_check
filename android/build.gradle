@@ -36,6 +36,6 @@ android {
 
 
 dependencies {
-    implementation 'com.scottyab:rootbeer-lib:0.0.8'
+    implementation 'com.scottyab:rootbeer-lib:0.1.1'
     implementation 'androidx.annotation:annotation:1.1.0'
 }
