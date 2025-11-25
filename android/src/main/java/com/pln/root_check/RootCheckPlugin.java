@@ -1,15 +1,11 @@
 package com.pln.root_check;
 
 import android.annotation.SuppressLint;
-import android.content.ContentResolver;
 import android.content.Context;
 
 import androidx.annotation.NonNull;
 
 import com.scottyab.rootbeer.RootBeer;
-
-import java.util.HashMap;
-import java.util.Map;
 
 import io.flutter.embedding.engine.plugins.FlutterPlugin;
 import io.flutter.plugin.common.BinaryMessenger;
@@ -17,7 +13,6 @@ import io.flutter.plugin.common.MethodCall;
 import io.flutter.plugin.common.MethodChannel;
 import io.flutter.plugin.common.MethodChannel.MethodCallHandler;
 import io.flutter.plugin.common.MethodChannel.Result;
-import io.flutter.plugin.common.PluginRegistry.Registrar;
 
 /**
  * RootCheckPlugin
@@ -25,19 +20,13 @@ import io.flutter.plugin.common.PluginRegistry.Registrar;
 public class RootCheckPlugin implements FlutterPlugin, MethodCallHandler {
     MethodChannel channel;
     Context context;
-    Map<String, Object> list = new HashMap<String, Object>();
 
     @Override
     public void onAttachedToEngine(@NonNull FlutterPluginBinding flutterPluginBinding) {
         setupMethodChannel(
-                flutterPluginBinding.getFlutterEngine().getDartExecutor(),
+                flutterPluginBinding.getBinaryMessenger(),
                 flutterPluginBinding.getApplicationContext()
         );
-    }
-
-    public static void registerWith(Registrar registrar) {
-        RootCheckPlugin plugin = new RootCheckPlugin();
-        plugin.setupMethodChannel(registrar.messenger(), registrar.context());
     }
 
     @SuppressLint("MethodCall")

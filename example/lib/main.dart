@@ -27,7 +27,7 @@ class _MyAppState extends State<MyApp> {
     bool? checkForDangerousProps = await RootCheck.checkForDangerousProps;
     bool? checkForMagiskBinary = await RootCheck.checkForMagiskBinary;
     bool? checkForNativeLibraryReadAccess =
-        await RootCheck.checkForNativeLibraryReadAccess;
+    await RootCheck.checkForNativeLibraryReadAccess;
     bool? checkForRootNative = await RootCheck.checkForRootNative;
     bool? checkForRWPaths = await RootCheck.checkForRWPaths;
     bool? checkForSuBinary = await RootCheck.checkForSuBinary;
@@ -35,7 +35,7 @@ class _MyAppState extends State<MyApp> {
     bool? isRootedWithBusyBoxCheck = await RootCheck.isRootedWithBusyBoxCheck;
     bool? isRooted = await RootCheck.isRooted;
     bool? detectPotentiallyDangerousApps =
-        await RootCheck.detectPotentiallyDangerousApps;
+    await RootCheck.detectPotentiallyDangerousApps;
     bool? detectRootCloakingApps = await RootCheck.detectRootCloakingApps;
     bool? detectRootManagementApps = await RootCheck.detectRootManagementApps;
     bool? detectTestKeys = await RootCheck.detectTestKeys;
